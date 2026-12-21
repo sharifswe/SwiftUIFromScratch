@@ -8,14 +8,25 @@
 import SwiftUI
 
 struct ContentView: View {
+    @State private var selection = 0
+    // это возрвращает View
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView(selection: $selection){
+            FoodListView().tabItem{
+                VStack{
+                    Image(systemName: "suit.heart")
+                    Text("Food")
+                }
+            }.tag(0)
+            AboutVidw().tabItem{
+                VStack{
+                    Image(systemName: "star")
+                    Text("About")
+                }
+            }.tag(1)
+     
         }
-        .padding()
+        
     }
 }
 
