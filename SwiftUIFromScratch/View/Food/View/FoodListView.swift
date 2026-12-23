@@ -26,7 +26,9 @@ struct FoodListView: View {
                     FilterView(favesShowed: favesShowed).environmentObject(vm)
                     ForEach(vm.foods){
                         food in if !self.favesShowed || food.isFavorite {
-                            Text(food.name)
+                            NavigationLink(destination: FoodView()){
+                                Text(food.name)
+                            }
                         }
                     }
                 }

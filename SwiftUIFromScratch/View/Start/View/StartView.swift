@@ -1,5 +1,5 @@
 //
-//  AboutVidw.swift
+//  StartView.swift
 //  SwiftUIFromScratch
 //
 //  Created by Sharif Sharipov on 21/12/26.
@@ -7,10 +7,14 @@
 
 import SwiftUI
 
-struct AboutVidw: View {
+struct StartView:View {
     var body: some View {
         VStack(alignment: .center){
-            Text("About info viewwww")
+            Text("Start viewww")
         }
     }
+}
+
+#Preview {
+    StartView()
 }
