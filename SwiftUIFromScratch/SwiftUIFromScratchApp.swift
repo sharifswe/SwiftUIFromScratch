@@ -11,8 +11,8 @@ import SwiftUI
 struct SwiftUIFromScratchApp: App {
     var body: some Scene {
         WindowGroup {
-            ChatListView()
-           // ContentView()
+     
+           ContentView()
         }
     }
 }
